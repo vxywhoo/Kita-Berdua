@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+
+@theme {
+    --font-poppins: 'Poppins', sans-serif;
+}
+
+.lagu-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 9999px;
+    background: #F58EAE;
+    border: 2px solid #ffffff;
+    box-shadow: 0 1px 3px rgba(245, 142, 174, 0.5);
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.lagu-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+.lagu-slider::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    border-radius: 9999px;
+    background: #F58EAE;
+    border: 2px solid #ffffff;
+    box-shadow: 0 1px 3px rgba(245, 142, 174, 0.5);
+    cursor: pointer;
+}
+
+@keyframes eq-bounce {
+    0%, 100% {
+        transform: scaleY(0.35);
+    }
+    50% {
+        transform: scaleY(1);
+    }
+}
+
+.animate-eq-1 {
+    animation: eq-bounce 0.8s ease-in-out infinite;
+}
+.animate-eq-2 {
+    animation: eq-bounce 0.6s ease-in-out 0.2s infinite;
+}
+.animate-eq-3 {
+    animation: eq-bounce 0.9s ease-in-out 0.4s infinite;
+}
